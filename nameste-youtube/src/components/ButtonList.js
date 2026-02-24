@@ -1,9 +1,17 @@
-import React from 'react'
+import React from "react";
+import Button from "./Button";
 
 const ButtonList = () => {
   return (
-    <div>ButtonList</div>
-  )
-}
+    <div className="flex">
+      <Button name="All" />
+      <Button name="Gaming" />
+      <Button name="Song" />
+      <Button name="Live" />
+      <Button name="Soccer"/>
+      <Button name="Cricket"/>
+    </div>
+  );
+};
 
-export default ButtonList
+export default ButtonList;
